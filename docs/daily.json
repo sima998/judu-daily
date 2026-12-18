@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-18",
+  "quotes": [
+    {
+      "id": "daily-zh-2026-12-18",
+      "lang": "zh",
+      "category": "poem",
+      "text": "岁岁金河复玉关，朝朝马策与刀环。",
+      "author": "柳中庸",
+      "work": "征人怨 / 征怨"
+    },
+    {
+      "id": "daily-en-2026-12-18",
+      "lang": "en",
+      "category": "en",
+      "text": "Star of the brave!--whose beam hath shed\nSuch glory o'er the quick and dead--\nThou radiant and adored deceit!",
+      "author": "George Gordon, Lord Byron",
+      "work": "On the Star of \"The Legion of Honour\""
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f5">
+  <meta name="description" content="句读，每天读一点值得留下的文字。从诗词与经典里，遇见一句正好想读的话。">
+  <meta name="format-detection" content="telephone=no,email=no,address=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="句读">
+  <meta name="applicable-device" content="mobile">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="句读">
+  <meta property="og:title" content="句读 · 每日好句">
+  <meta property="og:description" content="从诗词与经典文字里，遇见一句刚好想读的话。每天更新，中英文皆有出处。">
+  <meta property="og:image" content="https://sima998.github.io/judu-daily/assets/share.jpg">
+  <meta property="og:url" content="https://sima998.github.io/judu-daily/">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta itemprop="image" content="https://sima998.github.io/judu-daily/assets/share.jpg">
+  <link rel="apple-touch-icon" href="assets/share.jpg">
+  <title>句读 · 每日好句</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="at-entry">
+  <!-- 供微信抓取分享缩略图，勿删 -->
+  <img class="wechat-thumb" src="assets/share.jpg" alt="" width="600" height="600">
+
+  <div id="entry-screen" class="entry-screen" aria-label="进入句读">
+    <div class="entry-card">
+      <span class="entry-kicker">句读 · DAILY READING</span>
+      <h1 id="entry-title">每天，读一句好文字。</h1>
+      <p id="entry-subtitle">从诗词与经典里，遇见今天想留下的一句。</p>
+      <div class="entry-actions"><button id="enter-site" type="button">进入网站</button><button id="leave-site" type="button">退出</button></div>
+    </div>
+  </div>
+  <div class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="句读首页"><span class="brand-mark">句</span><span>句读<span class="brand-dot">.</span></span></a>
+      <div class="header-right"><span class="header-caption">每天读一点值得留下的文字</span><button id="return-entry" class="header-exit" type="button">退出</button><button class="icon-button saved-toggle" type="button" title="查看收藏" aria-label="查看收藏" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.75h12a1 1 0 0 1 1 1v15.5l-7-4.7-7 4.7V4.75a1 1 0 0 1 1-1Z"/></svg></button></div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span id="today-label">今日摘句</span></div>
+          <h1 id="page-title">把喜欢的句子，<br>留给今天。</h1>
+          <p>从诗词与经典文字里，遇见一句刚好想读的话。</p>
+          <div class="intro-meta"><span id="date-label"></span><span class="meta-divider"></span><span>每日更新</span></div>
+        </div>
+        <div class="intro-visual"><img src="assets/books.jpg" alt="翻开的书页与温暖的阅读空间"><span class="visual-note">A LITTLE READING, EVERY DAY</span></div>
+      </section>
+
+      <section class="featured" aria-labelledby="featured-heading">
+        <div class="section-topline"><h2 id="featured-heading">今日精选</h2><span class="section-index">01 / TODAY'S PICK</span></div>
+        <div id="featured-content"></div>
+      </section>
+
+      <section class="collection" aria-labelledby="collection-heading">
+        <div class="collection-header"><div><div class="section-kicker">EXPLORE WORDS</div><h2 id="collection-heading">更多好句</h2></div><span id="collection-count" class="collection-count"></span></div>
+        <div class="filters" role="tablist" aria-label="句子分类">
+          <button class="filter active" type="button" role="tab" aria-selected="true" data-filter="all">全部</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="poem">古诗词</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="zh">中文</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="en">英文</button>
+        </div>
+        <div id="quote-list" class="quote-list" aria-live="polite"></div>
+        <p id="empty-state" class="empty-state" hidden>这里还没有收藏。遇到喜欢的句子，点一下书签就能存下。</p>
+      </section>
+    </main>
+
+    <footer><span>句读 · 每日好句</span><span>文字有出处，喜欢有归处。</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="quote-detail" class="detail-backdrop" aria-hidden="true"><div class="detail-card" role="dialog" aria-modal="true" aria-labelledby="detail-heading"><button id="close-detail" class="detail-close" type="button" aria-label="关闭">×</button><span id="detail-category" class="detail-kicker"></span><h2 id="detail-heading">一句好文字</h2><blockquote id="detail-text"></blockquote><p id="detail-credit"></p><button id="detail-copy" type="button">复制句子与出处</button></div></div>
+  <div id="wechat-share-tip" class="wechat-share-tip" hidden><div class="share-arrow">↗</div><p>点右上角的 <strong>···</strong><br>分享给朋友或朋友圈</p><button type="button" aria-label="关闭分享提示">知道了</button></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
