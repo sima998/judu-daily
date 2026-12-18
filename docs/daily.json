@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-18",
+      "id": "daily-zh-2026-12-19",
       "lang": "zh",
       "category": "poem",
-      "text": "喜得故人同待诏，拟沽春酒醉京华。",
-      "author": "高启",
-      "work": "清明呈馆中诸公"
+      "text": "来时父母知隔生，重著衣裳如送死。",
+      "author": "王建",
+      "work": "渡辽水"
     },
     {
-      "id": "daily-en-2026-12-18",
+      "id": "daily-en-2026-12-19",
       "lang": "en",
       "category": "en",
-      "text": "Alas! 'tis true, I have gone here and there,\nAnd made my self a motley to the view,\nGor'd mine own thoughts, sold cheap what is most dear,",
-      "author": "William Shakespeare",
-      "work": "Sonnet 110: Alas! 'tis true, I have gone here and there"
+      "text": "\"Nimium ne crede colori.\"--Virgil,\nECLOGUE THE FIRST.\n          _London.--Before the Door of a Lecture Room_.",
+      "author": "George Gordon, Lord Byron",
+      "work": "The Blues: A Literary Eclogue"
     }
   ]
 }
