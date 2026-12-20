@@ -1,13 +1,21 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "quotes": [
     {
-      "id": "daily-en-2026-12-20",
+      "id": "daily-zh-2026-12-21",
+      "lang": "zh",
+      "category": "poem",
+      "text": "之子归穷泉，重壤永幽隔。",
+      "author": "潘安",
+      "work": "悼亡诗三首"
+    },
+    {
+      "id": "daily-en-2026-12-21",
       "lang": "en",
       "category": "en",
-      "text": "Fierce roars the midnight storm\nO'er the wild mountain,\nDark clouds the night deform,",
-      "author": "Percy Bysshe Shelley",
-      "work": "Song"
+      "text": "Richard Pigott, the forger, was a very bad man,\nAnd to gainsay it there's nobody can,\nBecause for fifty years he pursued a career of deceit,",
+      "author": "William Topaz McGonagall",
+      "work": "Richard Pigott, the Forger"
     }
   ]
 }
