@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-21",
+      "id": "daily-zh-2026-12-22",
       "lang": "zh",
       "category": "poem",
-      "text": "之子归穷泉，重壤永幽隔。",
-      "author": "潘安",
-      "work": "悼亡诗三首"
+      "text": "欲将轻骑逐，大雪满弓刀。",
+      "author": "卢纶",
+      "work": "和张仆射塞下曲·其三"
     },
     {
-      "id": "daily-en-2026-12-21",
+      "id": "daily-en-2026-12-22",
       "lang": "en",
       "category": "en",
-      "text": "Richard Pigott, the forger, was a very bad man,\nAnd to gainsay it there's nobody can,\nBecause for fifty years he pursued a career of deceit,",
-      "author": "William Topaz McGonagall",
-      "work": "Richard Pigott, the Forger"
+      "text": "A shovel of his ashes took\nFrom the hearth's obscurest nook,\nMuttering mysteries as she went.",
+      "author": "Percy Bysshe Shelley",
+      "work": "Fragment of a Ghost Story"
     }
   ]
 }
