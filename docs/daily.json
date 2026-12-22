@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-22",
+      "id": "daily-zh-2026-12-23",
       "lang": "zh",
       "category": "poem",
-      "text": "欲将轻骑逐，大雪满弓刀。",
-      "author": "卢纶",
-      "work": "和张仆射塞下曲·其三"
+      "text": "淮水东边旧时月，夜深还过女墙来。",
+      "author": "刘禹锡",
+      "work": "金陵五题·石头城"
     },
     {
-      "id": "daily-en-2026-12-22",
+      "id": "daily-en-2026-12-23",
       "lang": "en",
       "category": "en",
-      "text": "A shovel of his ashes took\nFrom the hearth's obscurest nook,\nMuttering mysteries as she went.",
-      "author": "Percy Bysshe Shelley",
-      "work": "Fragment of a Ghost Story"
+      "text": "Death is a road our dearest friends have gone;\nWhy with such leaders, fear to say, \"Lead on?\"\nIts gate repels, lest it too soon be tried,",
+      "author": "James Henry Leigh Hunt",
+      "work": "Death"
     }
   ]
 }
