@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-23",
+      "id": "daily-zh-2026-12-24",
       "lang": "zh",
       "category": "poem",
-      "text": "淮水东边旧时月，夜深还过女墙来。",
-      "author": "刘禹锡",
-      "work": "金陵五题·石头城"
+      "text": "那堪好风景，独上洛阳桥。",
+      "author": "李益",
+      "work": "上洛桥"
     },
     {
-      "id": "daily-en-2026-12-23",
+      "id": "daily-en-2026-12-24",
       "lang": "en",
       "category": "en",
-      "text": "Death is a road our dearest friends have gone;\nWhy with such leaders, fear to say, \"Lead on?\"\nIts gate repels, lest it too soon be tried,",
-      "author": "James Henry Leigh Hunt",
-      "work": "Death"
+      "text": "\"Had we never loved sae kindly,\n                Had we never loved sae blindly,\n                Never met--or never parted,",
+      "author": "George Gordon, Lord Byron",
+      "work": "The Bride of Abydos. A Turkish Tale"
     }
   ]
 }
