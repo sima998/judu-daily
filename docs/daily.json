@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-24",
+      "id": "daily-zh-2026-12-25",
       "lang": "zh",
       "category": "poem",
-      "text": "那堪好风景，独上洛阳桥。",
-      "author": "李益",
-      "work": "上洛桥"
+      "text": "偶应非熊兆，尊为帝者师。",
+      "author": "刘基",
+      "work": "题太公钓渭图"
     },
     {
-      "id": "daily-en-2026-12-24",
+      "id": "daily-en-2026-12-25",
       "lang": "en",
       "category": "en",
-      "text": "\"Had we never loved sae kindly,\n                Had we never loved sae blindly,\n                Never met--or never parted,",
-      "author": "George Gordon, Lord Byron",
-      "work": "The Bride of Abydos. A Turkish Tale"
+      "text": "Remembrance has a rear and front, --\n'T is something like a house;\nIt has a garret also",
+      "author": "Emily Dickinson",
+      "work": "Remembrance has a rear and front,"
     }
   ]
 }
