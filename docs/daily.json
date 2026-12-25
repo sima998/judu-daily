@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-25",
+      "id": "daily-zh-2026-12-26",
       "lang": "zh",
       "category": "poem",
-      "text": "偶应非熊兆，尊为帝者师。",
-      "author": "刘基",
-      "work": "题太公钓渭图"
+      "text": "江涵雁影梅花瘦，四无尘、雪飞云起，夜窗如昼。",
+      "author": "卢祖皋",
+      "work": "贺新郎·挽住风前柳"
     },
     {
-      "id": "daily-en-2026-12-25",
+      "id": "daily-en-2026-12-26",
       "lang": "en",
       "category": "en",
-      "text": "Remembrance has a rear and front, --\n'T is something like a house;\nIt has a garret also",
-      "author": "Emily Dickinson",
-      "work": "Remembrance has a rear and front,"
+      "text": "How sweetly shines, through azure skies,\n  The lamp of Heaven on Lora's shore;\nWhere Alva's hoary turrets rise,",
+      "author": "George Gordon, Lord Byron",
+      "work": "Oscar of Alva"
     }
   ]
 }
