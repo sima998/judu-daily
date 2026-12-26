@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-26",
+      "id": "daily-zh-2026-12-27",
       "lang": "zh",
       "category": "poem",
-      "text": "江涵雁影梅花瘦，四无尘、雪飞云起，夜窗如昼。",
-      "author": "卢祖皋",
-      "work": "贺新郎·挽住风前柳"
+      "text": "儿大诗书女丝麻，公但读书煮春茶。",
+      "author": "黄庭坚",
+      "work": "送王郎"
     },
     {
-      "id": "daily-en-2026-12-26",
+      "id": "daily-en-2026-12-27",
       "lang": "en",
       "category": "en",
-      "text": "How sweetly shines, through azure skies,\n  The lamp of Heaven on Lora's shore;\nWhere Alva's hoary turrets rise,",
+      "text": "\"But if any old Lady, Knight, Priest, or Physician,\n   Should condemn me for printing a second edition;\n   If good Madam Squintum my work should abuse,",
       "author": "George Gordon, Lord Byron",
-      "work": "Oscar of Alva"
+      "work": "Answer to Some Elegant Verses Sent by a Friend to the Author, Complaining That One of His Descriptions Was Rather Too Warmly Drawn"
     }
   ]
 }
