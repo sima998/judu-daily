@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-27",
+      "id": "daily-zh-2026-12-28",
       "lang": "zh",
       "category": "poem",
-      "text": "儿大诗书女丝麻，公但读书煮春茶。",
-      "author": "黄庭坚",
-      "work": "送王郎"
+      "text": "织女牵牛送夕阳，临看不觉鹊桥长。",
+      "author": "德容",
+      "work": "七夕二首·其二"
     },
     {
-      "id": "daily-en-2026-12-27",
+      "id": "daily-en-2026-12-28",
       "lang": "en",
       "category": "en",
-      "text": "\"But if any old Lady, Knight, Priest, or Physician,\n   Should condemn me for printing a second edition;\n   If good Madam Squintum my work should abuse,",
-      "author": "George Gordon, Lord Byron",
-      "work": "Answer to Some Elegant Verses Sent by a Friend to the Author, Complaining That One of His Descriptions Was Rather Too Warmly Drawn"
+      "text": "Swift as a spirit hastening to his task\nOf glory and of good, the Sun sprang forth\nRejoicing in his splendour, and the mask",
+      "author": "Percy Bysshe Shelley",
+      "work": "The Triumph of Life"
     }
   ]
 }
