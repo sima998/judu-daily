@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-29",
+      "id": "daily-zh-2026-12-30",
       "lang": "zh",
       "category": "poem",
-      "text": "满园花菊郁金黄，中有孤丛色似霜。",
-      "author": "白居易",
-      "work": "重阳席上赋白菊"
+      "text": "瀑布风前千尺影，疑泻银河一派。",
+      "author": "朱栴",
+      "work": "念奴娇·雪霁夜月中登楼望贺兰山作"
     },
     {
-      "id": "daily-en-2026-12-29",
+      "id": "daily-en-2026-12-30",
       "lang": "en",
       "category": "en",
-      "text": "Wilt thou forget the happy hours\nWhich we buried in Love's sweet bowers,\nHeaping over their corpses cold",
-      "author": "Percy Bysshe Shelley",
-      "work": "The Past"
+      "text": "Light flows our war of mocking words, and yet,\nBehold, with tears mine eyes are wet!\nI feel a nameless sadness o'er me roll.",
+      "author": "Matthew Arnold",
+      "work": "The Buried Life"
     }
   ]
 }
