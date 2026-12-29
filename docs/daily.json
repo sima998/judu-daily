@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-28",
+      "id": "daily-zh-2026-12-29",
       "lang": "zh",
       "category": "poem",
-      "text": "织女牵牛送夕阳，临看不觉鹊桥长。",
-      "author": "德容",
-      "work": "七夕二首·其二"
+      "text": "满园花菊郁金黄，中有孤丛色似霜。",
+      "author": "白居易",
+      "work": "重阳席上赋白菊"
     },
     {
-      "id": "daily-en-2026-12-28",
+      "id": "daily-en-2026-12-29",
       "lang": "en",
       "category": "en",
-      "text": "Swift as a spirit hastening to his task\nOf glory and of good, the Sun sprang forth\nRejoicing in his splendour, and the mask",
+      "text": "Wilt thou forget the happy hours\nWhich we buried in Love's sweet bowers,\nHeaping over their corpses cold",
       "author": "Percy Bysshe Shelley",
-      "work": "The Triumph of Life"
+      "work": "The Past"
     }
   ]
 }
