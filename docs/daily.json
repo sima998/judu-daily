@@ -1,21 +1,13 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-30",
+      "id": "daily-zh-2026-12-31",
       "lang": "zh",
       "category": "poem",
-      "text": "瀑布风前千尺影，疑泻银河一派。",
-      "author": "朱栴",
-      "work": "念奴娇·雪霁夜月中登楼望贺兰山作"
-    },
-    {
-      "id": "daily-en-2026-12-30",
-      "lang": "en",
-      "category": "en",
-      "text": "Light flows our war of mocking words, and yet,\nBehold, with tears mine eyes are wet!\nI feel a nameless sadness o'er me roll.",
-      "author": "Matthew Arnold",
-      "work": "The Buried Life"
+      "text": "砧杵敲残深巷月，井梧摇落故园秋。",
+      "author": "陆游",
+      "work": "秋思"
     }
   ]
 }
