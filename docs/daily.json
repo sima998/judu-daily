@@ -1,13 +1,21 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "quotes": [
     {
-      "id": "daily-zh-2026-12-31",
+      "id": "daily-zh-2027-01-01",
       "lang": "zh",
       "category": "poem",
-      "text": "砧杵敲残深巷月，井梧摇落故园秋。",
-      "author": "陆游",
-      "work": "秋思"
+      "text": "狎兴生疏，酒徒萧索，不似少年时。",
+      "author": "柳永",
+      "work": "少年游·长安古道马迟迟"
+    },
+    {
+      "id": "daily-en-2027-01-01",
+      "lang": "en",
+      "category": "en",
+      "text": "And where is truth? On tombs? for such to thee\nHas been my heart--and thy dead memory\nHas lain from childhood, many a changeful year,",
+      "author": "Percy Bysshe Shelley",
+      "work": "Fragment: The Sepulchre of Memory"
     }
   ]
 }
