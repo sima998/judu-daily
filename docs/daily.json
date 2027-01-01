@@ -1,21 +1,21 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "quotes": [
     {
-      "id": "daily-zh-2027-01-01",
+      "id": "daily-zh-2027-01-02",
       "lang": "zh",
       "category": "poem",
-      "text": "狎兴生疏，酒徒萧索，不似少年时。",
-      "author": "柳永",
-      "work": "少年游·长安古道马迟迟"
+      "text": "露叶翻风惊鹊坠。暗落青林红子。",
+      "author": "陈师道",
+      "work": "清平乐·秋光烛地"
     },
     {
-      "id": "daily-en-2027-01-01",
+      "id": "daily-en-2027-01-02",
       "lang": "en",
       "category": "en",
-      "text": "And where is truth? On tombs? for such to thee\nHas been my heart--and thy dead memory\nHas lain from childhood, many a changeful year,",
-      "author": "Percy Bysshe Shelley",
-      "work": "Fragment: The Sepulchre of Memory"
+      "text": "The minister and norice unto vices,\nWhich that men call in English idleness,\nThe porter at the gate is of delices;",
+      "author": "Geoffrey Chaucer",
+      "work": "The Canterbury Tales: The Second Nun's Tale"
     }
   ]
 }
