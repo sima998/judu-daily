@@ -1,21 +1,21 @@
 {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "quotes": [
     {
-      "id": "daily-zh-2027-01-02",
+      "id": "daily-zh-2027-01-03",
       "lang": "zh",
       "category": "poem",
-      "text": "露叶翻风惊鹊坠。暗落青林红子。",
-      "author": "陈师道",
-      "work": "清平乐·秋光烛地"
+      "text": "中年亲友难别，丝竹缓离愁。",
+      "author": "苏轼",
+      "work": "水调歌头·安石在东海"
     },
     {
-      "id": "daily-en-2027-01-02",
+      "id": "daily-en-2027-01-03",
       "lang": "en",
       "category": "en",
-      "text": "The minister and norice unto vices,\nWhich that men call in English idleness,\nThe porter at the gate is of delices;",
+      "text": "THE PROLOGUE.\nThis worthy limitour, this noble Frere,\nHe made always a manner louring cheer",
       "author": "Geoffrey Chaucer",
-      "work": "The Canterbury Tales: The Second Nun's Tale"
+      "work": "The Canterbury Tales: The Friar's Tale"
     }
   ]
 }
